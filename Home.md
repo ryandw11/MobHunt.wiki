@@ -1,6 +1,7 @@
 # Welcome to the MobHunt wiki!
 
-The current version for 1.9+ is 1.4.6!
+Mob Hunt Supports 1.9 - 1.10.x!  
+You should use 1.10.x though!
 
 Use the wiki pages if you need any help >
 
