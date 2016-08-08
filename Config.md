@@ -57,6 +57,61 @@ It looks like this:
 `Money: '6:30'` This would pick between 6 and 30!
 
 ##Rewards
+Rewards allows you to reward your player for killing x amount of mobs with money!  
+```Yaml
+#Rewards:
+Rewards:
+    '1':
+      Kills: 50
+      Money: 100
+      Message: '&aYou have killed &650&a mobs and earned $100! Good Job!'
+    '2':
+      Kills: 100
+      Money: 150
+      Message: '&aYou have killed &6100&a mobs and earned $150! Good Job!'
+    '3':
+      Kills: 250
+      Money: 200
+      Message: '&aYou have killed &6250&a mobs and earned $200! Good Job!'
+    '4':
+      Kills: 400
+      Money: 900
+      Message: '&aYou have killed &6400&a mobs and earned $900! Amazing Job!'
+    Reward_Format: '&7Get &a{kills} &7kills for &a{money} &7dollars!'
+    #Number of rewards
+    Number: 4
+```
+There can be an unlimited amount of rewards!  
+`'1':` The reward number.  
+
+`Kills: 50` The amount of kills required to get this reward.  
+
+`Money: 100` The amount of money it gives you for getting the reward.  
+
+`Message: '&aYou have killed &650&a mobs and earned $100! Good Job!'` The message the player gets when completing this reward.  
+
+`Reward_Format: '&7Get &a{kills} &7kills for &a{money} &7dollars!'` The format the rewards will be displayed in when doing /mb rewards.  
+
+`Number: 4` The number of rewards you have!  
+
+##Announcements!
+Announcements allow you to broadcast to the server when a player has killed a mob!
+```yaml
+Announcements:
+    enderdragon: '&e{player} &ahas killed the &eEnderdragon!'
+    wither: '&e{player} &ahas killed the &eWither!'
+```
+`enderdragon:` This is the mob that will trigger the broadcast. Look at the mob config for the names!  
+
+`'&e{player} &ahas killed the &eEnderdragon!'` This is the message the will be sent to all players!
+
+##Changing the config every update:
+If the config has changed in the current update. There are some ways you can deal with it.
+###Reseting the config
+You can delete the config and redo everything.
+###Adding in the missing parts
+You could also add in the parts that are missing!  
+It doesn't matter the order as long as it is spelled right and you copied it right!
 
 
-
+I hope this helped you edit your config!
