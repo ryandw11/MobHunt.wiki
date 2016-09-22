@@ -18,6 +18,13 @@ Particle:
 
 GameMode_Limit:
     Enabled: true
+
+#You may want to remove world.
+Worlds_Not_Allowed:
+    - Put_Worlds_That_Are_Not_Allowed_Here
+    - Put_Worlds_That_Are_Not_Allowed_Here_Nether
+    - Put_Worlds_That_Are_Not_Allowed_Here_End
+
 ```
 Now here all the explanations:  
 `Mob_Kill_Message: '&aYou killed&e {mob} &aand earned&e {money} &adollars!'` This allowes you to change the chat message if that is enabled!  
@@ -35,6 +42,7 @@ Now here all the explanations:
 `GameMode_Limit:
     Enabled: true` If this is true then when a player in creative kills a mob. They don't get any money! ___Options: true, false___  
 
+`Worlds_Not_Allowed:` Here you would put something like `- World_Name`. This Allows you to disable which world Mobhunt does not have effect in.
 ## Editing the mobs!
 All mobs are listed here. In this example only one mob will be edited!  
 All mobs settings look like this:
