@@ -113,11 +113,11 @@ Announcements:
 
 `'&e{player} &ahas killed the &eEnderdragon!'` This is the message the will be sent to all players!
 
-##Changing the config every update:
+## Changing the config every update:  
 If the config has changed in the current update. There are some ways you can deal with it.
-###Reseting the config
+### Reseting the config
 You can delete the config and redo everything.
-###Adding in the missing parts
+### Adding in the missing parts
 You could also add in the parts that are missing!  
 It doesn't matter the order as long as it is spelled right and you copied it right!
 
